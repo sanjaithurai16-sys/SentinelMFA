@@ -1,0 +1,116 @@
+{
+  "model_name": "RandomForestClassifier (Scikit-learn)",
+  "baseline_model_name": "LogisticRegression (Scikit-learn)",
+  "comparison_models": [
+    {
+      "name": "RandomForestClassifier (Deployed)",
+      "accuracy": 0.9292,
+      "f1_weighted": 0.9322
+    },
+    {
+      "name": "GradientBoostingClassifier",
+      "accuracy": 0.9271,
+      "f1_weighted": 0.9288
+    },
+    {
+      "name": "LogisticRegression (Baseline)",
+      "accuracy": 0.9437,
+      "f1_weighted": 0.9443
+    }
+  ],
+  "dataset_path": "ml/login_risk_dataset.csv",
+  "dataset_note": "Synthetic documented demo dataset (9 features including simulated location change).",
+  "total_samples": 2400,
+  "train_samples": 1920,
+  "test_samples": 480,
+  "class_distribution": {
+    "Low Risk": 1151,
+    "Medium Risk": 478,
+    "High Risk": 771
+  },
+  "accuracy": 0.9292,
+  "precision_weighted": 0.942,
+  "recall_weighted": 0.9292,
+  "f1_weighted": 0.9322,
+  "baseline_accuracy": 0.9437,
+  "baseline_f1_weighted": 0.9443,
+  "confusion_matrix": [
+    [
+      213,
+      17,
+      0
+    ],
+    [
+      4,
+      92,
+      0
+    ],
+    [
+      0,
+      13,
+      141
+    ]
+  ],
+  "class_names": [
+    "Low Risk",
+    "Medium Risk",
+    "High Risk"
+  ],
+  "feature_importances": [
+    {
+      "feature": "failed_attempts_recent",
+      "label": "Recent Failed Attempts",
+      "importance": 0.2877,
+      "importance_pct": 28.8
+    },
+    {
+      "feature": "ip_change_count_24h",
+      "label": "IP Changes (Last 24h)",
+      "importance": 0.1896,
+      "importance_pct": 19.0
+    },
+    {
+      "feature": "is_new_ip",
+      "label": "New / Changed IP Address",
+      "importance": 0.1144,
+      "importance_pct": 11.4
+    },
+    {
+      "feature": "is_new_location",
+      "label": "Unusual Login Location",
+      "importance": 0.1116,
+      "importance_pct": 11.2
+    },
+    {
+      "feature": "is_unusual_hour",
+      "label": "Unusual Login Hour",
+      "importance": 0.0916,
+      "importance_pct": 9.2
+    },
+    {
+      "feature": "is_new_device",
+      "label": "New / Unseen Device",
+      "importance": 0.0599,
+      "importance_pct": 6.0
+    },
+    {
+      "feature": "login_hour",
+      "label": "Login Hour (0\u201323)",
+      "importance": 0.0494,
+      "importance_pct": 4.9
+    },
+    {
+      "feature": "time_since_last_login_hours",
+      "label": "Hours Since Last Login",
+      "importance": 0.0493,
+      "importance_pct": 4.9
+    },
+    {
+      "feature": "is_rapid_retry",
+      "label": "Rapid Retry After Failure",
+      "importance": 0.0466,
+      "importance_pct": 4.7
+    }
+  ],
+  "trained_at": "2026-12-24T05:52:47+00:00"
+}
